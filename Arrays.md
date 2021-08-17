@@ -2,7 +2,7 @@
 
 Given an array A[] and a number x, check for pair in A[] with sum as x
 
-```c_pp
+```C
 void quickSort(int * , int, int);
 bool hasArrayTwoCandidates(int A[], int arr_size, int sum) {
     int l, r;
